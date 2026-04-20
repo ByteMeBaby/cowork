@@ -1,0 +1,21 @@
+CREATE TABLE "antenna_patterns" (
+	"id" text PRIMARY KEY NOT NULL,
+	"hidden" boolean DEFAULT false NOT NULL,
+	"creation_date" timestamp with time zone DEFAULT now() NOT NULL,
+	"pattern_name" text NOT NULL,
+	"diagram_type" text NOT NULL,
+	"antenna_model" text DEFAULT '' NOT NULL,
+	"band_mhz" text DEFAULT '' NOT NULL,
+	"frequency_mhz" text DEFAULT '' NOT NULL,
+	"gain_dbi" real NOT NULL,
+	"electric_tilt_extracted" text DEFAULT '' NOT NULL,
+	"electric_tilt_calc" text DEFAULT '' NOT NULL,
+	"pattern_creator" text DEFAULT '' NOT NULL,
+	"original_file_name" text DEFAULT '' NOT NULL,
+	"channel_type" text DEFAULT '' NOT NULL,
+	"version" text DEFAULT '' NOT NULL,
+	"comments" text DEFAULT '' NOT NULL,
+	"horizontal_pattern" jsonb,
+	"vertical_pattern" jsonb,
+	"created_at" timestamp with time zone DEFAULT now() NOT NULL
+);
